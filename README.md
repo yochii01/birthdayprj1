@@ -1,4 +1,4 @@
-# 🎁 Birthday Gift Page
+# Birthday Gift Page
 
 A small birthday website made with HTML, CSS and JavaScript.
 
